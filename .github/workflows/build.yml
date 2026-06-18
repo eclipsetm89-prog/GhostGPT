@@ -4,7 +4,6 @@
 //  GhostGPT v8 — Native right-click context menu AI switcher
 // ─────────────────────────────────────────────────────────────────────────────
 
-// FIX: ContextMenu is a TRAIT. Must be imported so its methods are in scope.
 // Menu is the concrete struct that implements it.
 use muda::{ContextMenu, Menu, MenuEvent, MenuItem, PredefinedMenuItem};
 use tao::{
